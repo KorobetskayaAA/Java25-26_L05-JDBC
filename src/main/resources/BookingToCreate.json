@@ -1,0 +1,32 @@
+{
+  "bookRef": "TestBR",
+  "bookDate": "2025-08-01T12:53:13.000+04",
+  "tickets": [
+    {
+      "ticketNo": "Test00001",
+      "passengerId": "1234000001",
+      "passengerName": "TEST PASSANGER1",
+      "outbound": true,
+      "segments": [
+        {
+          "flightId": 1659,
+          "fareConditions": "Comfort",
+          "price": 9999.0
+        }
+      ]
+    },
+    {
+      "ticketNo": "Test00002",
+      "passengerId": "1234000002",
+      "passengerName": "TEST PASSANGER2",
+      "outbound": false,
+      "segments": [
+        {
+          "flightId": 13823,
+          "fareConditions": "Comfort",
+          "price": 9999.0
+        }
+      ]
+    }
+  ]
+}
